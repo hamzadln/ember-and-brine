@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Brine — a duel on the foundry catwalk</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #05070a; }
+  #game {
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: block;
+    image-rendering: auto;
+    cursor: crosshair;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.9);
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Ember and Brine: a two player fighting game. Ember is on the left, Brine on the right, each with a health bar, and three moves with different reach and recovery."></canvas>
+<p id="status" role="status" aria-live="polite">Ember and Brine. Two players share one keyboard: Ember uses A and D to walk, W for the jab, S for the swing, E for the lunge and shift to guard; Brine uses the arrow keys to walk, up for the jab, down for the swing, numpad 3 for the lunge and numpad 0 to guard. The best of three rounds ends with a winner.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

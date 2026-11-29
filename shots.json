@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-duel.jpg",
+    "query": "?shot=duel&seed=1"
+  },
+  {
+    "name": "2-ranges.jpg",
+    "query": "?shot=ranges&seed=1"
+  },
+  {
+    "name": "3-impact.jpg",
+    "query": "?shot=impact&seed=1"
+  },
+  {
+    "name": "4-winner.jpg",
+    "query": "?shot=winner&seed=1"
+  }
+]
